@@ -1,0 +1,8 @@
+{
+  "name": "Studypilot",
+  "description": "StudyPilot is your personal AI-powered learning companion, designed to make studying easier, faster and more effective.\n\nUpload your lecture notes, understand complicated topics in minutes, generate challenging CBT questions, practise for examinations and track your academic progress.\n\nWith an intelligent AI tutor, personalised study plans, timed examinations and interactive learning challenges, StudyPilot gives you the tools to study smarter and perform better.\n\nWhether you\u0027re a university student, secondary school student or independent learner, StudyPilot helps you turn difficult subjects into understandable lessons.\n\nStudy smarter. Learn faster. Achieve more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
